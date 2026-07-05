@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel | Ingeniero en Software - 3D Experience</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="webgl-container">
+        <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <div class="custom-cursor"></div>
+
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo"><img src="./img/logoLanding.png" alt="Logo" style="height:80px; vertical-align:middle;"></a>
+            <ul class="nav-links">
+                <li><a href="#sobre-mi" data-hover="Sobre mí">Sobre mí</a></li>
+                <li><a href="#lenguajes" data-hover="Lenguajes">Lenguajes</a></li>
+                <li><a href="#proyectos" data-hover="Proyectos">Proyectos</a></li>
+                <li><a href="#eventos" data-hover="Eventos">Eventos</a></li>
+                <li><a href="#certificaciones" data-hover="Certificaciones">Certificaciones</a></li>
+                <li><a href="#GitHup" data-hover="GitHub">GitHub</a></li>
+                <li><a href="#CertificadosPDF" data-hover="Certificados PDF">Certificados PDF</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- Hero Section -->
+            <section id="sobre-mi" class="panel">
+                <div class="panel-content">
+                    <div class="hero-content-wrapper" style="display: flex; gap: 4rem; align-items: center; flex-wrap: wrap;">
+                        <div class="hero-text-wrapper" style="flex: 1; min-width: 300px;">
+                            <p class="hero-sub reveal-text">Hola, soy Emmanuel Urbina Guerrero</p>
+                            <h1 class="hero-titulo reveal-text">Emmanuel.<br><span class="outline-text">Build. Scale. Optimize.</span></h1>
+                            <p class="hero-descripcion reveal-text">
+                                Soy estudiante de Ingenieria en Software especializado en algoritmia, eficiencia y gestión de proyectos. Me apasiona resolver problemas complejos mediante código limpio y buenas prácticas de programación.
+                            </p>
+                            <a href="#proyectos" class="btn-cta magnetic-btn">
+                                <span class="btn-text">Ver mis proyectos</span>
+                            </a>
+                        </div>
+                        <div class="hero-image-wrapper reveal-text" style="flex: 1; max-width: 400px; position: relative;">
+                            <img src="./img/yo.png" alt="Emmanuel" style="width: 100%; border-radius: 16px;">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lenguajes Section -->
+            <section id="lenguajes" class="panel">
+                <div class="panel-content">
+                    <h2 class="titulo-seccion reveal-text">Lenguajes de <span class="accent">Programación</span></h2>
+                    <div class="mosaic-grid skills-grid">
+                        <div class="mosaic-item skill-item"><img src="./img/logojava.png" alt="Java" style="width: 50px; margin-bottom: 1rem;"><p>Java</p></div>
+                        <div class="mosaic-item skill-item"><img src="./img/logopython.png" alt="Python" style="width: 50px; margin-bottom: 1rem;"><p>Python</p></div>
+                        <div class="mosaic-item skill-item"><img src="./img/logoc.png" alt="C" style="width: 50px; margin-bottom: 1rem;"><p>C</p></div>
+                        <div class="mosaic-item skill-item"><img src="./img/logocsharp.png" alt="C#" style="width: 50px; margin-bottom: 1rem;"><p>C#</p></div>
+                        <div class="mosaic-item skill-item"><img src="./img/logojs.png" alt="JavaScript" style="width: 50px; margin-bottom: 1rem;"><p>JavaScript</p></div>
+                        <div class="mosaic-item skill-item"><img src="./img/logoc++.png" alt="C++" style="width: 50px; margin-bottom: 1rem;"><p>C++</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Proyectos Section -->
+            <section id="proyectos" class="panel">
+                <div class="panel-content" style="position: relative;">
+                    <h2 class="titulo-seccion reveal-text">Mis <span class="accent">Proyectos</span></h2>
+                    
+                    <div class="slider-controls">
+                        <button class="slider-btn slider-prev">❮</button>
+                        <button class="slider-btn slider-next">❯</button>
+                    </div>
+
+                    <div class="horizontal-scroll-container">
+                        <div class="horizontal-scroll-wrapper">
+                            
+                            <div class="proyecto-card glass-panel">
+                                <h3>Elevador Inclusivo</h3>
+                                <p>Un elevador accesible para personas con movilidad reducida o con ceguera, cuenta con control por medio de gestos de la mano y por medio de voz en ingles y español</p>
+                                <div class="tech-tags"><span>python</span><span>arduino</span></div>
+                            </div>
+                            
+                            <div class="proyecto-card glass-panel">
+                                <h3>SAM</h3>
+                                <p>Sistema de monitoreo para colmenas mediante sensores de humedad, peso y temperatura con una interfaz web para la gestion de un negocio apicola</p>
+                                <div class="tech-tags"><span>esp32</span><span>JavaScript</span><span>Java</span><span>Javalin</span><span>MySQL</span><span>html</span><span>css</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>DentiHuesos</h3>
+                                <p>Aplicacion de escritorio para la gestion de clientes y medicamentos de un consultorio odontologico</p>
+                                <div class="tech-tags"><span>C#</span><span>MySQL</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>TaskFlow</h3>
+                                <p>Aplicacion de escritorio para la gestion de tareas para correr en linux</p>
+                                <div class="tech-tags"><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>JSON</span><span>YAML</span><span>SVG</span><span>Markdown</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>ForceQuit</h3>
+                                <p>Aplicacion de escritorio para Forzar la salida de aplicaciones en ArchLinux mediante una interfaz grafica</p>
+                                <div class="tech-tags"><span>Python</span><span>QSS/CSS</span><span>JSON</span><span>Shell</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>El Malo, El Bueno y El Pixeleado</h3>
+                                <p>Video juego shooter sin interfaz Grafica, puramente en consola de 2 jugadores en un mismo teclado</p>
+                                <div class="tech-tags"><span>C++</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>Wallpaper-Picker</h3>
+                                <p>Aplicación gráfica de escritorio para previsualizar, seleccionar y aplicar dinámicamente fondos de pantalla animados en video para el entorno Hyprland</p>
+                                <div class="tech-tags"><span>python</span><span>gtk4</span><span>css</span><span>ffmpeg</span><span>mpvpaper</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>Statistical-Intelligence-Platform</h3>
+                                <p>Plataforma web interactiva para el análisis estadístico avanzado, el procesamiento de datos y la generación de visualizaciones analíticas a través de un panel de control dinámico.</p>
+                                <div class="tech-tags"><span>react</span><span>typescript</span><span>python</span><span>fastapi</span><span>pandas</span></div>
+                            </div>
+
+                            <div class="proyecto-card glass-panel">
+                                <h3>BayesIQ Analytics</h3>
+                                <p>Herramienta de análisis estadístico predictivo que utiliza el teorema de Bayes y modelos de probabilidad para la inferencia de datos.</p>
+                                <div class="tech-tags"><span>python</span><span>pandas</span><span>scipy</span><span>scikit-learn</span><span>javascript</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Eventos Section -->
+            <section id="eventos" class="panel">
+                <div class="panel-content">
+                    <h2 class="titulo-seccion reveal-text">Mis <span class="accent">Eventos</span></h2>
+                    <div class="mosaic-grid eventos-grid">
+                        <div class="mosaic-item evento-card glass-panel" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                            <img src="./img/congresoaniei.jpeg" alt="Hackathon" style="width: 100%; height: 200px; object-fit: cover;">
+                            <div style="padding: 2rem;">
+                                <span class="evento-tag">Hackathon</span>
+                                <h3>ANIEI hackathon 2024</h3>
+                                <p>Una competencia de programacion competitiva celebrado en guadalajara en el que participe representando a chiapas opteniendo el 29avo lugar nacional</p>
+                            </div>
+                        </div>
+                        <div class="mosaic-item evento-card glass-panel" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                            <img src="./img/kiskitFallFest.png" alt="Kiskit Fall Fest" style="width: 100%; height: 200px; object-fit: cover;">
+                            <div style="padding: 2rem;">
+                                <span class="evento-tag">Kiskit Fall Fest</span>
+                                <h3>Kiskit Fall Fest 2025</h3>
+                                <p>Un evento de parte de la IVM para dar un curso de 4 semanas de computacion cuantica en el que participe en el planetario de Tuxtla Gutierrez 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certificaciones Section -->
+            <section id="certificaciones" class="panel">
+                <div class="panel-content">
+                    <h2 class="titulo-seccion reveal-text">Certificaciones y <span class="accent">Cursos</span></h2>
+                    <div class="timeline">
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>AWS Academy Graduate - Cloud Foundations - Training Badge</h3>
+                                <p>Amazon Web Services (AWS) <span>[2025]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Networking Basics</h3>
+                                <p>Cisco <span>[2025]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Operating Systems Support</h3>
+                                <p>Cisco <span>[2026]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Operating Systems Basics</h3>
+                                <p>Cisco <span>[2026]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Python</h3>
+                                <p>Santander Open Academy <span>[2025]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Reglas de la IA: como usarla sin correr riesgos legales</h3>
+                                <p>Santander Open Academy <span>[2025]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Certificate of Participation QISKIT FALL FEST</h3>
+                                <p>IBM <span>[2025]</span></p>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal-text">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-panel">
+                                <h3>Introduction to Computer Vision with TensorFlow</h3>
+                                <p>Microsoft Learn Student Ambassador <span>[2024]</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enlaces Externos -->
+            <section id="GitHup" class="panel links-panel">
+                <div class="panel-content">
+                    <h2 class="titulo-seccion reveal-text">Redes y <span class="accent">Recursos</span></h2>
+                    <div class="links-container">
+                        <a href="https://github.com/EmmanuelEUG" target="_blank" class="glass-btn magnetic-btn">
+                            <img src="./img/githuplogo.png" alt="GitHub" style="width: 30px; margin-right: 15px;">
+                            <span class="btn-text">GitHub Perfil</span>
+                        </a>
+                        <a id="CertificadosPDF" href="https://drive.google.com/drive/folders/15ldiQJsAP71DhlpqLGA1FNK6AiKXH-TG?usp=sharing" target="_blank" class="glass-btn magnetic-btn">
+                            <img src="./img/drivelogo.webp" alt="Drive" style="width: 30px; margin-right: 15px;">
+                            <span class="btn-text">Certificados PDF</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <div class="footer-content glass-panel">
+                    <p>&copy; 2026 Emmanuel Urbina Guerrero. 3D Experience Redesign.</p>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Scripts CDN: GSAP y ThreeJS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./main.js"></script>
+
+</body>
+</html>
